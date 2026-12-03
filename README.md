@@ -465,7 +465,7 @@ If this work is useful to you, please cite:
 @article{zhu_dampe_bgo_hierarchical,
   title   = {Hierarchical Deep Learning for Zenith-to-Horizon Electron
              Trajectory Reconstruction in the DAMPE BGO Calorimeter},
-  author  = {Zhu, Xun and Ma, PengXiong and Guo, JianHua and Li, Xiang},
+  author  = {Xun Zhu and Pengxiong Ma and Jianhua Guo and Xiang Li and Wenhao Li and Chuan Yue and Shijun Lei},
   journal = {Astroparticle Physics},
   note    = {Submitted}
 }

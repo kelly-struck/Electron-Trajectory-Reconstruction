@@ -476,10 +476,12 @@ If this work is useful to you, please cite:
 | Author | Affiliation |
 |---|---|
 | Xun Zhu | School of Computer Science, Nanjing University of Posts and Telecommunications, Nanjing, China · Purple Mountain Observatory, CAS |
-| **PengXiong Ma** ✉️ | Key Laboratory of Dark Matter and Space Astronomy, Purple Mountain Observatory, CAS, Nanjing, China — `mapx@pmo.ac.cn` |
-| JianHua Guo | Purple Mountain Observatory, CAS · School of Astronomy and Space Science, USTC, Hefei, China |
+| **Pengxiong Ma** ✉️ | Key Laboratory of Dark Matter and Space Astronomy, Purple Mountain Observatory, CAS, Nanjing, China — `mapx@pmo.ac.cn` |
+| Jianhua Guo | Purple Mountain Observatory, CAS · School of Astronomy and Space Science, USTC, Hefei, China |
 | Xiang Li | Purple Mountain Observatory, CAS · School of Astronomy and Space Science, USTC, Hefei, China |
-
+| Wenhao Li | Purple Mountain Observatory, CAS · School of Astronomy and Space Science, USTC, Hefei, China |
+| Chuan Yue | Purple Mountain Observatory, CAS · School of Astronomy and Space Science, USTC, Hefei, China |
+| Shijun Lei | Purple Mountain Observatory, CAS · School of Astronomy and Space Science, USTC, Hefei, China |
 ---
 
 ## 📦 Data & Code Availability
@@ -490,7 +492,7 @@ If this work is useful to you, please cite:
 
 ## 🙏 Acknowledgments
 
-The DAMPE mission was funded by the strategic priority science and technology projects in space science of Chinese Academy of Sciences (CAS). In China, the data analysis was supported by the National Key Research and Development Program of China (No. 2022YFF0503302), we acknowledge the support from the National Natural Science Foundation of China (No. 12227805). We also thank W. H. Li for simulation data selection and helpful discussion with S. J. Lei.
+The DAMPE mission was funded by the strategic priority science and technology projects in space science of Chinese Academy of Sciences (CAS). this work is supported by the National Key Research and Development Program of China (No. 2022YFF0503302) and the National Natural Science Foundation of China (No. 12220101003 and No. 12622312), the operation of DAMPE is supported by the Strategic Priority Program on Space Science of CAS (No. E02212A02S). 
 
 <div align="center">
 <sub>Built on the <a href="https://dampe.ustc.edu.cn/">DAMPE</a> BGO calorimeter · Geant4 simulation · TensorFlow/Keras</sub>
